@@ -1,0 +1,526 @@
+{
+  "meta": {
+    "source": "supergreen-nutrition-allergen.pdf",
+    "lastUpdated": "Jul 2026"
+  },
+  "data": {
+    "signatureBowls": [
+      {
+        "name": "Grilled Salmon Bowl",
+        "serving": 430,
+        "cal": 484,
+        "carbs": 19,
+        "fat": 28,
+        "protein": 39,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Fish",
+          "Sesame",
+          "Soy"
+        ]
+      },
+      {
+        "name": "Yakiniku Beef Bowl",
+        "serving": 420,
+        "cal": 833,
+        "carbs": 50,
+        "fat": 49,
+        "protein": 48,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Sesame",
+          "Soy",
+          "Nuts",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Teriyaki Chicken Bowl",
+        "serving": 460,
+        "cal": 482,
+        "carbs": 31,
+        "fat": 26,
+        "protein": 31,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Soy",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Lean Chicken Bowl",
+        "serving": 420,
+        "cal": 397,
+        "carbs": 14,
+        "fat": 17,
+        "protein": 47,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Soy",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Mala Prawn Bowl",
+        "serving": 340,
+        "cal": 322,
+        "carbs": 36,
+        "fat": 10,
+        "protein": 22,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Sesame",
+          "Shellfish",
+          "Soy",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Smoked Duck Bowl",
+        "serving": 395,
+        "cal": 437,
+        "carbs": 21,
+        "fat": 25,
+        "protein": 32,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Sesame",
+          "Shellfish",
+          "Soy",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Vegan Power Bowl",
+        "serving": 370,
+        "cal": 356,
+        "carbs": 54,
+        "fat": 8,
+        "protein": 17,
+        "allergens": [
+          "Allium"
+        ]
+      }
+    ],
+    "bases": [
+      {
+        "name": "Romaine Lettuce",
+        "serving": 45,
+        "cal": 8,
+        "carbs": 1,
+        "fat": 0,
+        "protein": 1,
+        "allergens": []
+      },
+      {
+        "name": "Brown Rice",
+        "serving": 130,
+        "cal": 210,
+        "carbs": 45,
+        "fat": 1.2,
+        "protein": 4.8,
+        "allergens": []
+      },
+      {
+        "name": "Fusilli Pasta",
+        "serving": 100,
+        "cal": 181,
+        "carbs": 37,
+        "fat": 1,
+        "protein": 6,
+        "allergens": [
+          "Gluten"
+        ]
+      },
+      {
+        "name": "Soba Noodle",
+        "serving": 100,
+        "cal": 121,
+        "carbs": 23,
+        "fat": 1,
+        "protein": 5,
+        "allergens": [
+          "Gluten"
+        ]
+      }
+    ],
+    "proteins": [
+      {
+        "name": "Sichuan Mala Prawn",
+        "serving": 65,
+        "cal": 113,
+        "carbs": 2,
+        "fat": 5,
+        "protein": 15,
+        "allergens": [
+          "Gluten",
+          "Sesame",
+          "Shellfish",
+          "Soy"
+        ]
+      },
+      {
+        "name": "Teriyaki Chicken",
+        "serving": 100,
+        "cal": 208,
+        "carbs": 7,
+        "fat": 12,
+        "protein": 18,
+        "allergens": [
+          "Gluten",
+          "Soy"
+        ]
+      },
+      {
+        "name": "Smoked Duck",
+        "serving": 80,
+        "cal": 158,
+        "carbs": 2,
+        "fat": 10,
+        "protein": 15,
+        "allergens": [
+          "Gluten"
+        ]
+      },
+      {
+        "name": "Rosemary Sous-Vide Chicken",
+        "serving": 80,
+        "cal": 109,
+        "carbs": 3,
+        "fat": 1,
+        "protein": 22,
+        "allergens": [
+          "Allium"
+        ]
+      },
+      {
+        "name": "Yakiniku Beef",
+        "serving": 80,
+        "cal": 284,
+        "carbs": 9,
+        "fat": 20,
+        "protein": 17,
+        "allergens": [
+          "Gluten",
+          "Soy",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Oven-Baked Salmon",
+        "serving": 100,
+        "cal": 209,
+        "carbs": 0,
+        "fat": 13,
+        "protein": 23,
+        "allergens": [
+          "Fish"
+        ]
+      },
+      {
+        "name": "Black Pepper Chicken",
+        "serving": 100,
+        "cal": 232,
+        "carbs": 13,
+        "fat": 12,
+        "protein": 18,
+        "allergens": [
+          "Gluten",
+          "Soy"
+        ]
+      }
+    ],
+    "hotToppings": [
+      {
+        "name": "Roasted Baby Corn",
+        "serving": 60,
+        "cal": 30,
+        "carbs": 3,
+        "fat": 2,
+        "protein": 0,
+        "allergens": []
+      },
+      {
+        "name": "Roasted Sweet Potato",
+        "serving": 80,
+        "cal": 95,
+        "carbs": 17,
+        "fat": 3,
+        "protein": 0,
+        "allergens": []
+      },
+      {
+        "name": "Chickpea Relish",
+        "serving": 60,
+        "cal": 67,
+        "carbs": 2,
+        "fat": 3,
+        "protein": 8,
+        "allergens": [
+          "Allium"
+        ]
+      },
+      {
+        "name": "Oven-Baked Broccoli",
+        "serving": 90,
+        "cal": 69,
+        "carbs": 3,
+        "fat": 5,
+        "protein": 3,
+        "allergens": []
+      },
+      {
+        "name": "Sesame Tofu",
+        "serving": 90,
+        "cal": 175,
+        "carbs": 7,
+        "fat": 11,
+        "protein": 12,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Sesame",
+          "Soy"
+        ]
+      },
+      {
+        "name": "Roasted Pumpkin",
+        "serving": 80,
+        "cal": 64,
+        "carbs": 6,
+        "fat": 4,
+        "protein": 1,
+        "allergens": []
+      }
+    ],
+    "coldToppings": [
+      {
+        "name": "Achar",
+        "serving": 55,
+        "cal": 222,
+        "carbs": 28,
+        "fat": 10,
+        "protein": 5,
+        "allergens": [
+          "Sesame",
+          "Soy",
+          "Nuts",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Jalapeños",
+        "serving": 40,
+        "cal": 7,
+        "carbs": 1.4,
+        "fat": 0,
+        "protein": 0.36,
+        "allergens": [
+          "Allium"
+        ]
+      },
+      {
+        "name": "Japanese Cucumber",
+        "serving": 45,
+        "cal": 12,
+        "carbs": 2,
+        "fat": 0,
+        "protein": 1,
+        "allergens": []
+      },
+      {
+        "name": "Sweet Corn",
+        "serving": 45,
+        "cal": 28,
+        "carbs": 6,
+        "fat": 0,
+        "protein": 1,
+        "allergens": []
+      },
+      {
+        "name": "Edamame",
+        "serving": 45,
+        "cal": 54,
+        "carbs": 4,
+        "fat": 2,
+        "protein": 5,
+        "allergens": []
+      },
+      {
+        "name": "Kimchi",
+        "serving": 50,
+        "cal": 12,
+        "carbs": 2,
+        "fat": 0,
+        "protein": 1,
+        "allergens": [
+          "Gluten",
+          "Shellfish",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Japanese Seaweed",
+        "serving": 50,
+        "cal": 25,
+        "carbs": 4,
+        "fat": 1,
+        "protein": 0,
+        "allergens": [
+          "Gluten"
+        ]
+      },
+      {
+        "name": "Cherry Tomato",
+        "serving": 55,
+        "cal": 16,
+        "carbs": 3,
+        "fat": 0,
+        "protein": 1,
+        "allergens": []
+      },
+      {
+        "name": "Raisin",
+        "serving": 25,
+        "cal": 88,
+        "carbs": 21,
+        "fat": 0,
+        "protein": 1,
+        "allergens": []
+      },
+      {
+        "name": "Purple Cabbage",
+        "serving": 25,
+        "cal": 8,
+        "carbs": 2,
+        "fat": 0,
+        "protein": 0,
+        "allergens": []
+      },
+      {
+        "name": "Hard Boiled Egg",
+        "serving": 55,
+        "cal": 82,
+        "carbs": 0,
+        "fat": 6,
+        "protein": 7,
+        "allergens": [
+          "Egg"
+        ]
+      },
+      {
+        "name": "Sous Vide Egg",
+        "serving": 55,
+        "cal": 82,
+        "carbs": 0,
+        "fat": 6,
+        "protein": 7,
+        "allergens": [
+          "Egg"
+        ]
+      }
+    ],
+    "dressings": [
+      {
+        "name": "Mint Jalapeño",
+        "serving": 40,
+        "cal": 134,
+        "carbs": 2,
+        "fat": 14,
+        "protein": 0,
+        "allergens": [
+          "Allium"
+        ]
+      },
+      {
+        "name": "Japanese Roasted Sesame",
+        "serving": 40,
+        "cal": 134,
+        "carbs": 2,
+        "fat": 14,
+        "protein": 0,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Sesame",
+          "Soy"
+        ]
+      },
+      {
+        "name": "Honey Mustard",
+        "serving": 40,
+        "cal": 107,
+        "carbs": 10,
+        "fat": 7,
+        "protein": 1,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Soy"
+        ]
+      },
+      {
+        "name": "Ginger Soy",
+        "serving": 40,
+        "cal": 132,
+        "carbs": 6,
+        "fat": 12,
+        "protein": 0,
+        "allergens": [
+          "Gluten",
+          "Soy",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Honey Lime",
+        "serving": 40,
+        "cal": 170,
+        "carbs": 11,
+        "fat": 14,
+        "protein": 0,
+        "allergens": [
+          "Gluten"
+        ]
+      },
+      {
+        "name": "Spicy Mayo",
+        "serving": 40,
+        "cal": 195,
+        "carbs": 6,
+        "fat": 19,
+        "protein": 0,
+        "allergens": [
+          "Gluten",
+          "Egg",
+          "Soy",
+          "Allium"
+        ]
+      },
+      {
+        "name": "Balsamic Vinaigrette",
+        "serving": 40,
+        "cal": 204,
+        "carbs": 6,
+        "fat": 20,
+        "protein": 0,
+        "allergens": []
+      },
+      {
+        "name": "Extra Virgin Olive Oil",
+        "serving": 40,
+        "cal": 360,
+        "carbs": 0,
+        "fat": 40,
+        "protein": 0,
+        "allergens": []
+      }
+    ]
+  }
+}
