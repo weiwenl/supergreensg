@@ -4,6 +4,8 @@ It's a vibe coded app with intentions to count my calories when I visit [Supergr
 
 The app is a simple calorie and macro calculator for Supergreen bowls. Pick one of the signature bowls or build your own from bases, proteins, hot and cold toppings and dressings, then see live totals as you go. It also surfaces allergens and tracks Supergreen's minimum-order requirements for build-your-own bowls. It is mobile-first for quick checks in-store, but works well on wide screens too.
 
+**Live app:** https://weiwenl.github.io/supergreensg/
+
 This is an unofficial, community project and is not affiliated with Supergreen.
 
 ## Screenshots
